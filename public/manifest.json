@@ -1,0 +1,26 @@
+{
+  "name": "Vamos a Polonia",
+  "short_name": "Vamos a Polonia",
+  "description": "Paquete completo para trabajar y legalizarte en Polonia. Operado por Solvex Global.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a1628",
+  "theme_color": "#0a1628",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/logo/logo.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logo/logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "travel"],
+  "lang": "es"
+}

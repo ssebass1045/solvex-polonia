@@ -1,6 +1,13 @@
 "use client";
 
-import { CheckCircle, Shield, Users, FileCheck, Globe, Award } from "lucide-react";
+import {
+  CheckCircle,
+  Shield,
+  Users,
+  FileCheck,
+  Globe,
+  Award,
+} from "lucide-react";
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef, useState, useEffect } from "react";
@@ -15,7 +22,8 @@ const trustPoints = [
   {
     icon: Shield,
     title: "Proceso 100% legal",
-    description: "Cumplimos con todas las regulaciones migratorias de Polonia y la UE.",
+    description:
+      "Cumplimos con todas las regulaciones migratorias de Polonia y la UE.",
     color: "text-solvex-blue",
   },
   {
@@ -81,8 +89,12 @@ function Counter({ end, suffix, duration = 2 }: CounterProps) {
   }, [isInView, end, duration]);
 
   return (
-    <div ref={ref} className="text-3xl md:text-4xl font-bold text-solvex-cyan mb-2">
-      {count}{suffix}
+    <div
+      ref={ref}
+      className="text-3xl md:text-4xl font-bold text-solvex-cyan mb-2"
+    >
+      {count}
+      {suffix}
     </div>
   );
 }
@@ -107,8 +119,8 @@ export default function Trust() {
             Operado por <span className="text-solvex-cyan">Solvex Global</span>
           </h2>
           <p className="text-lg opacity-90 max-w-3xl mx-auto">
-            Somos una empresa con experiencia internacional en procesos migratorios legales y seguros.
-            Tu tranquilidad es nuestra prioridad.
+            Somos una empresa con experiencia internacional en procesos
+            migratorios legales y seguros. Tu tranquilidad es nuestra prioridad.
           </p>
         </motion.div>
 
@@ -123,7 +135,9 @@ export default function Trust() {
             <motion.div
               key={index}
               initial={{ opacity: 0, scale: 0.8 }}
-              animate={isInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.8 }}
+              animate={
+                isInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.8 }
+              }
               transition={{ duration: 0.5, delay: 0.3 + index * 0.1 }}
               className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center"
             >
@@ -145,7 +159,9 @@ export default function Trust() {
               className="bg-white/5 backdrop-blur-sm rounded-2xl p-8 border border-white/10 hover:border-solvex-cyan/30 transition-all duration-300"
             >
               <div className="flex items-start space-x-4">
-                <div className={`h-12 w-12 rounded-xl bg-white/10 flex items-center justify-center ${point.color}`}>
+                <div
+                  className={`h-12 w-12 rounded-xl bg-white/10 flex items-center justify-center ${point.color}`}
+                >
                   <point.icon className="h-6 w-6" />
                 </div>
                 <div>
@@ -170,9 +186,10 @@ export default function Trust() {
                 ¿Por qué elegir Solvex Global?
               </h3>
               <p className="opacity-90 mb-6">
-                Con sedes en múltiples países y años de experiencia en procesos migratorios, 
-                garantizamos un servicio profesional, transparente y efectivo. 
-                Nuestro equipo multicultural entiende tus necesidades y te acompaña en cada paso.
+                Con sedes en múltiples países y años de experiencia en procesos
+                migratorios, garantizamos un servicio profesional, transparente
+                y efectivo. Nuestro equipo multicultural entiende tus
+                necesidades y te acompaña en cada paso.
               </p>
               <div className="flex flex-wrap gap-4">
                 <div className="flex items-center space-x-2">
@@ -195,14 +212,16 @@ export default function Trust() {
                   <Globe className="h-12 w-12 text-solvex-cyan" />
                 </div>
                 <a
-                  href="https://www.solvexamerica.com"
+                  href="https://www.solvexg.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-solvex-cyan hover:text-solvex-sky font-bold text-lg transition-colors"
                 >
-                  www.solvexamerica.com
+                  www.solvexg.com
                 </a>
-                <p className="text-sm opacity-80 mt-2">Visita nuestro sitio oficial</p>
+                <p className="text-sm opacity-80 mt-2">
+                  Visita nuestro sitio oficial
+                </p>
               </div>
             </div>
           </div>
@@ -219,7 +238,8 @@ export default function Trust() {
             ¿Listo para comenzar tu nueva vida en Polonia?
           </h3>
           <p className="text-lg opacity-90 mb-8 max-w-2xl mx-auto">
-            Da el primer paso hacia tu futuro. Nuestros asesores están listos para guiarte.
+            Da el primer paso hacia tu futuro. Nuestros asesores están listos
+            para guiarte.
           </p>
           <motion.button
             whileHover={{ scale: 1.05 }}
